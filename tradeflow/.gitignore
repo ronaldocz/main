@@ -1,0 +1,17 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+node_modules/
+.next/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+*.log

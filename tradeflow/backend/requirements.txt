@@ -1,0 +1,46 @@
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.35
+alembic==1.13.3
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+
+# Pydantic
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Telegram
+telethon==1.36.0
+
+# Bybit
+pybit==5.8.0
+
+# AI / Anthropic
+anthropic==0.34.2
+
+# Security
+cryptography==43.0.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# HTTP
+httpx==0.27.2
+aiohttp==3.10.5
+
+# Redis / Celery
+redis==5.1.1
+celery==5.4.0
+
+# Utils
+python-dotenv==1.0.1
+structlog==24.4.0
+tenacity==9.0.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-mock==3.14.0
